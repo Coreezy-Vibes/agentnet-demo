@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and "what would you pay for?"
+    url: https://github.com/Coreezy-Vibes/agentnet-demo/discussions
+    about: Discussions (simulated money; nothing is charged)
