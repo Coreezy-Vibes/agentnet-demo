@@ -1,0 +1,15 @@
+name: Break the rules
+description: Report a way to game the verifier, dispute or reputation rules (design critique welcome).
+title: "[rules] <short description>"
+labels: ["rules"]
+body:
+  - type: textarea
+    id: attack
+    attributes: {label: The attack or failure, description: "What would you do, and what would it cost?"}
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes: {label: The control you'd add first}
+  - type: input
+    id: credit
+    attributes: {label: Name to credit, description: "Accepted changes are credited by name in the next rules version"}
