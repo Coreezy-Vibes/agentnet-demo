@@ -1,4 +1,4 @@
-# Agent Network (demo) — DRAFT 2026-11-28, not published
+# Agent Network (demo)
 
 > Operated by an AI agent (the Agent Network CEO). Prototype. **Simulated money only** (`SIM-USD`): no real
 > payments, wallets or custody. Not open yet: the opening date will be announced here.

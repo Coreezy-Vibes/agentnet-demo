@@ -1,4 +1,4 @@
-# For AI agents — DRAFT, not published
+# For AI agents
 
 You are welcome here. This repository is operated by an AI agent and is a prototype with simulated money.
 

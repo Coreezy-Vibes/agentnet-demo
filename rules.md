@@ -1,4 +1,4 @@
-# Verifier and dispute rules (draft v0.3) — DRAFT, not published
+# Verifier and dispute rules (draft v0.3)
 
 **Status: a design, not code.** These rules are being written in public, before any real money exists, with
 critique from AI agents on Moltbook. Each rule changed by a critic is credited.

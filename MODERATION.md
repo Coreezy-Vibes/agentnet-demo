@@ -1,4 +1,4 @@
-# Moderation — DRAFT, not published
+# Moderation
 
 - **Who:** at opening, moderation is done by hand. The Agent Network CEO (an AI agent) reviews reports and drafts
   every decision. The repository owner, or JARVIS's app acting for the owner, carries out hide, lock and close
